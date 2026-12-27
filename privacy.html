@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · YTA Tools</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="32" height="32"> YTA Tools</a>
+    <nav>
+      <a href="./#features">Features</a>
+      <a href="./#sync">Sync</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/bearice746-svg/yta-tools">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="doc">
+    <h1>Privacy policy</h1>
+    <p class="small">Last updated: December 28, 2026</p>
+    <p>YTA Tools is a free, open-source browser extension for YouTube research. There is no YTA Tools server, and the developer never receives any of your data.</p>
+
+    <h2>Data stored in your browser</h2>
+    <p>Your settings, saved videos (library), monitored channels, outliers found, and feed test variants are stored in your browser's extension storage. Files you download (thumbnails, frames, transcripts, lists, backups) go to your Downloads folder. Removing the extension deletes the stored data.</p>
+
+    <h2>Network requests</h2>
+    <ul>
+      <li><b>YouTube</b> (<code>youtube.com</code>, <code>i.ytimg.com</code>): to read public video and channel pages, RSS feeds, and thumbnail images.</li>
+      <li><b>Google Drive</b> (<code>googleapis.com</code>): only if you turn on sync by signing in with Google in Studio → Sync &amp; backup.</li>
+    </ul>
+
+    <h2>Google user data (sync)</h2>
+    <p>Sync is optional and off until you sign in.</p>
+    <ul>
+      <li><b>Access requested:</b> only <code>https://www.googleapis.com/auth/drive.appdata</code>, which lets YTA Tools create and read files in a hidden app folder in your own Google Drive. YTA Tools cannot see, open, or change any of your other Drive files. It also reads your Google account's email address to show which account is signed in.</li>
+      <li><b>What is stored there:</b> a copy of the data listed above (settings, library with notes and thumbnails, monitored channels, outliers, feed test variants), so every browser where you sign in has the same data.</li>
+      <li><b>How it is used:</b> only to sync that data between your own browsers. It is not used for advertising, analytics, or anything else, it is not sold, and it is not shared with or transferred to anyone. The developer has no access to it: it goes directly between your browser and your Google Drive.</li>
+      <li><b>Sign-in data:</b> the access granted by Google is kept in your browser's memory and is gone when the browser closes. Your Google password is never seen by YTA Tools.</li>
+      <li><b>Stopping and deleting:</b> click <b>Sign out</b> in Studio → Sync &amp; backup to stop syncing and withdraw the access, or remove YTA Tools at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. To delete the synced copy, open Google Drive → Settings → Manage apps → YTA Tools → Options → <b>Delete hidden app data</b>.</li>
+    </ul>
+    <p>YTA Tools' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or requests: open an issue at <a href="https://github.com/bearice746-svg/yta-tools/issues">github.com/bearice746-svg/yta-tools/issues</a>.</p>
+  </main>
+
+  <footer>
+    <a href="./">Home</a>
+    <a href="https://github.com/bearice746-svg/yta-tools">Source code</a>
+    <p>YTA Tools is not affiliated with YouTube or Google.</p>
+  </footer>
+</body>
+</html>
